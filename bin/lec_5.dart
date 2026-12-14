@@ -7,27 +7,27 @@ void main() {
   
   // Requirements:
   // 1. Declare a nullable List<String>.
-  List<String>? studentNames;
-
   // 2. Assign at least 5 student names to it.
+  // 3. Add a new student name.
+  // 4. Remove one student name.
+  // 5. Print the number of students.
+  // 6. Print the first student's name safely.
+  // 7. Handle the case where the list is null without causing an error.
+  
+  List<String>? studentNames;
   studentNames = ["hamed", 'medhat', 'mona', 'yusra', 'ragi'];
   print(' 2. assigned names to declared List "${studentNames ?? "no names"}"');
 
-  // 3. Add a new student name.
   (studentNames ??= []).add('noha');
   print(' 3. the new List after adding \'noha\' "${studentNames ?? 'no List'}"');
 
-  // 4. Remove one student name.
   studentNames?.remove('mona');
   print(' 4. the new List after removing \'mona\' "${studentNames ?? 'empty List'}"');
   
-  // 5. Print the number of students.
   print(' 5. number of students is "${studentNames?.length ?? 'no List found'}"');
 
-  // 6. Print the first student's name safely.
   print(' 6. first student name is "${studentNames?.firstOrNull ?? 'no students found'}"');
 
-  // 7. Handle the case where the list is null without causing an error.
   print ("--------------------------------------------------------------------");
 
   // Task 2 — Set: Unique Numbers
@@ -36,21 +36,21 @@ void main() {
   
   // Requirements:
   // 1. Declare a nullable Set<int>.
-  Set<int>? integerNumbers;
-
   // 2. Add these numbers: 10, 20, 30, 10, 40, 20.
+  // 3. Print the set and observe whether duplicate values are stored.
+  // 4. Check whether the number 30 exists.
+  // 5. Remove the number 20.
+  // 6. Handle the case where the set is null safely.
+  
+  Set<int>? integerNumbers;
   integerNumbers = {10, 20, 30, 10, 40, 20};
   
-  // 3. Print the set and observe whether duplicate values are stored.
   print(' 3. declared Set is "${integerNumbers ?? "no numbers neither Set"}"');
   
-  // 4. Check whether the number 30 exists.
   print (' 4. existence of number 30 is "${integerNumbers?.contains(30) ?? 'no Set found'}"');
 
-  // 5. Remove the number 20.
   print (' 5. remove of number 20 become "${integerNumbers?.remove(20) ?? 'Set not found'}"');
 
-  // 6. Handle the case where the set is null safely.
   print ("--------------------------------------------------------------------");
 
   // Task 3 — Map: Product Prices
@@ -60,22 +60,22 @@ void main() {
   
   // Requirements:
   // 1. Declare a nullable Map<String, double>.
-  Map<String, double>? productPrices; 
-
   // 2. Add three products with their prices.
-  productPrices = {"shoes": 5.236, "slipper": 6.258, "hat": 8.21};
-
   // 3. Print all product names.
-  print(" 3. all available products : ${productPrices ?? "no products found"}");
-
   // 4. Print the price of one specific product.
-  print(" 4. price of 'shoes' : ${productPrices?["shoes"] ?? "0.0 product and/or price not found"}");
-
   // 5. Try to access a product that does not exist.
-  print(" 5. price of 'home' : ${productPrices?["home"] ?? "0.0 home is not listed"}");
-
   // 6. Use null safety to provide a default price of 0.0 
   //    when the product is not found or the map is null.
+  
+  Map<String, double>? productPrices; 
+  productPrices = {"shoes": 5.236, "slipper": 6.258, "hat": 8.21};
+
+  print(" 3. all available products : ${productPrices ?? "no products found"}");
+
+  print(" 4. price of 'shoes' : ${productPrices?["shoes"] ?? "0.0 product and/or price not found"}");
+
+  print(" 5. price of 'home' : ${productPrices?["home"] ?? "0.0 home is not listed"}");
+
   print ("--------------------------------------------------------------------");
 
   // Task 4 — Greeting Function
