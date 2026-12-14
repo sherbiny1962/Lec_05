@@ -23,11 +23,8 @@ void main() {
 
   studentNames?.remove('mona');
   print(' 4. the new List after removing \'mona\' "${studentNames ?? 'empty List'}"');
-  
   print(' 5. number of students is "${studentNames?.length ?? 'no List found'}"');
-
   print(' 6. first student name is "${studentNames?.firstOrNull ?? 'no students found'}"');
-
   print ("--------------------------------------------------------------------");
 
   // Task 2 — Set: Unique Numbers
@@ -44,13 +41,9 @@ void main() {
   
   Set<int>? integerNumbers;
   integerNumbers = {10, 20, 30, 10, 40, 20};
-  
   print(' 3. declared Set is "${integerNumbers ?? "no numbers neither Set"}"');
-  
   print (' 4. existence of number 30 is "${integerNumbers?.contains(30) ?? 'no Set found'}"');
-
   print (' 5. remove of number 20 become "${integerNumbers?.remove(20) ?? 'Set not found'}"');
-
   print ("--------------------------------------------------------------------");
 
   // Task 3 — Map: Product Prices
@@ -69,13 +62,9 @@ void main() {
   
   Map<String, double>? productPrices; 
   productPrices = {"shoes": 5.236, "slipper": 6.258, "hat": 8.21};
-
   print(" 3. all available products : ${productPrices ?? "no products found"}");
-
   print(" 4. price of 'shoes' : ${productPrices?["shoes"] ?? "0.0 product and/or price not found"}");
-
   print(" 5. price of 'home' : ${productPrices?["home"] ?? "0.0 home is not listed"}");
-
   print ("--------------------------------------------------------------------");
 
   // Task 4 — Greeting Function
