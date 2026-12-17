@@ -49,7 +49,6 @@ void main() {
   // Task 3 — Map: Product Prices
   // Concept: Map and null safety.
   // Create a map that stores product names and their prices.
-  print ("task 03 :");
   
   // Requirements:
   // 1. Declare a nullable Map<String, double>.
@@ -60,11 +59,12 @@ void main() {
   // 6. Use null safety to provide a default price of 0.0 
   //    when the product is not found or the map is null.
   
+  print ("task 03 :");
   Map<String, double>? productPrices; 
   productPrices = {"shoes": 5.236, "slipper": 6.258, "hat": 8.21};
-  print(" 3. all available products : ${productPrices ?? "no products found"}");
-  print(" 4. price of 'shoes' : ${productPrices?["shoes"] ?? "0.0 product and/or price not found"}");
-  print(" 5. price of 'home' : ${productPrices?["home"] ?? "0.0 home is not listed"}");
+  print(" 3. all available product names : ${productPrices?.keys ?? "no products found"}");
+  print(" 4. price of 'shoes' : ${productPrices?["shoes"] ?? "${0.0} - product and/or price not found"}");
+  print(" 5. price of 'home' : ${productPrices?["home"] ?? "${0.0} - product and/or price not found"}");
   print ("--------------------------------------------------------------------");
 
   // Task 4 — Greeting Function
@@ -80,9 +80,9 @@ void main() {
   //    With your name.
   //    With another name.
   //    With null.
-  greetingFunction("Mohamed");
-  greetingFunction("Hassan");
-  greetingFunction(null);
+  greetUser("Mohamed");
+  greetUser("Hassan");
+  greetUser(null);
   print ("--------------------------------------------------------------------");
 
   // Task 5 — Calculate Age Function
@@ -100,12 +100,13 @@ void main() {
   // 5. Call the function with different birth years, including null.
   // 6. Print the returned results.
   print(' i was born in 1998 and aged ${calculateAge(1998)} years old');
+  print(' i was born in 2005 and aged ${calculateAge(2005)} years old');
   print(' i was born in 1800 and aged ${calculateAge(null)} years old');
   print ("--------------------------------------------------------------------");
 }
 
 // -----------------------------------------------------------------
-void greetingFunction (String? userName){
+void greetUser (String ? userName){
 
   print(" ezzayak ya '${userName ?? 'Guest'}'");
 }
